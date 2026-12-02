@@ -1,2 +1,16 @@
-
 data/raw/zomato.csv
+cat >> .gitignore <<'EOF'
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets (never upload these)
+.env
+*.pbix.bak
+EOF
